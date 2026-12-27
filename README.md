@@ -2,6 +2,8 @@
 
 I build small programs for small screens. My [Rust](https://github.com/xberenguer/stopwatch) and [Blood](https://github.com/xberenguer/stopwatch-blood) stopwatches run on the same round Waveshare ESP32-S3 display. You can follow a button press from source code to machine instructions, then see which pixels change.
 
+[Project directory](https://xn--sg8hhb.ws/projects/) · [Display memory](https://xn--sg8hhb.ws/projects/waveshare/) · [Compiler walkthrough](https://xn--sg8hhb.ws/projects/blood-xtensa/)
+
 ## Build for the ESP32-S3
 
 - **Fit a 466 × 466 display into a smaller buffer.** The [Rust renderer](https://github.com/xberenguer/stopwatch/tree/main/direct-boot) draws 16 rows at a time. Its pixel buffer takes 14,912 bytes instead of 434,312 for a whole RGB565 frame.
@@ -23,4 +25,4 @@ For handheld simulations, see [Video Poker for Pi Zero](https://github.com/xbere
 
 ### Reuse
 
-I consider my own original work public domain where I control the rights. Each project's existing licenses and credits still apply, including those for upstream code, artwork, fonts and other contributors' work.
+My own original contributions are public domain where I control the rights. Use whatever helps, even a single example. Each project's existing licenses and credits still apply, including those for upstream code, artwork, fonts and other contributors' work.
